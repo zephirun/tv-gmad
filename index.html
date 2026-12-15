@@ -3,6 +3,19 @@
 
 <head>
   <meta charset="UTF-8" />
+
+  <!-- Redireciona a versão antiga (Cloudflare Pages) para a nova TV no servidor interno.
+       ES5 puro para funcionar nas TVs antigas; só age no domínio pages.dev (dev local não é afetado). -->
+  <script>
+    (function () {
+      var host = window.location.hostname || '';
+      if (host.slice(-9) !== 'pages.dev') return;
+      var destino = 'http://172.25.0.228/tv/';
+      if (window.location.pathname.indexOf('/admin') === 0) destino += 'admin';
+      window.location.replace(destino);
+    })();
+  </script>
+
   <link rel="icon" type="image/svg+xml" href="/vite.svg" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
