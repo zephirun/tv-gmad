@@ -230,7 +230,7 @@ export default function Player({ currentItem, playlist, currentIndex, next, weat
                 {playlist.map((_, i) => (
                     <div key={i} style={{
                         height: '6px', width: i === currentIndex ? '30px' : '10px',
-                        borderRadius: '3px', background: i === currentIndex ? '#E35205' : 'rgba(255,255,255,0.2)',
+                        borderRadius: '3px', background: i === currentIndex ? '#ff613e' : 'rgba(255,255,255,0.2)',
                         transition: 'all 0.5s ease'
                     }} />
                 ))}
@@ -238,7 +238,7 @@ export default function Player({ currentItem, playlist, currentIndex, next, weat
 
             <style>{`
                 @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-                .spinner { width: 40px; height: 40px; border: 3px solid #333; border-top-color: #E35205; border-radius: 50%; }
+                .spinner { width: 40px; height: 40px; border: 3px solid #333; border-top-color: #ff613e; border-radius: 50%; }
                 iframe { width: 100%; height: 100%; border: none; pointer-events: none; transform: scale(1.1); }
             `}</style>
         </div>

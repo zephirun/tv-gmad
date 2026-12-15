@@ -26,7 +26,7 @@ class ErrorBoundary extends React.Component {
                 <div style={{ padding: '40px', color: '#7f1d1d', backgroundColor: '#fef2f2', height: '100vh', fontFamily: 'sans-serif', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center' }}>
                     <h1 style={{ fontSize: '32px', fontWeight: 'bold', marginBottom: '20px' }}>Opa! Algo deu errado.</h1>
                     <p style={{ fontSize: '18px', marginBottom: '10px' }}>O sistema encontrou um erro inesperado.</p>
-                    <p style={{ fontSize: '16px', fontWeight: 'bold', color: '#E35205' }}>Reiniciando o sistema em 10 segundos...</p>
+                    <p style={{ fontSize: '16px', fontWeight: 'bold', color: '#ff613e' }}>Reiniciando o sistema em 10 segundos...</p>
 
                     <div style={{ marginTop: '30px', padding: '20px', backgroundColor: '#fff', border: '1px solid #fecaca', borderRadius: '12px', maxWidth: '80%', overflow: 'hidden', boxShadow: '0 4px 6px rgba(0,0,0,0.1)' }}>
                         <p style={{ fontWeight: 'bold', marginBottom: '10px' }}>{this.state.error && this.state.error.toString()}</p>

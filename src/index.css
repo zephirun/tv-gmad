@@ -117,13 +117,13 @@
   --font-display: 'Frutiger LT Std', 'Frutiger', 'Outfit', sans-serif;
 
   /* Cores GMAD - Pantone */
-  --color-green-900: #275D38;
+  --color-green-900: #00692f;
   /* Pantone 7483C */
-  --color-green-800: #275D38;
-  --color-green-700: #275D38;
-  --color-orange-500: #E35205;
+  --color-green-800: #00692f;
+  --color-green-700: #00692f;
+  --color-orange-500: #ff613e;
   /* Pantone 166C */
-  --color-orange-600: #E35205;
+  --color-orange-600: #ff613e;
 }
 
 html,
@@ -209,24 +209,24 @@ h6 {
 
 /* Barra de título do player */
 .tv-title-bar {
-  background: #275D38;
-  border-top: 4px solid #E35205;
+  background: #00692f;
+  border-top: 4px solid #ff613e;
   padding: 1.5rem;
 }
 
 /* Card de clima */
 .tv-weather-card {
-  background: #275D38;
+  background: #00692f;
   /* Flat Green */
   border-radius: 12px;
   padding: 1.25rem;
   box-shadow: none !important;
-  border: 1px solid #1e462a;
+  border: 1px solid #0c3b23;
 }
 
 /* Card de Wi-Fi */
 .tv-wifi-card {
-  background: #E35205;
+  background: #ff613e;
   /* Flat Orange */
   border-radius: 12px;
   padding: 1.25rem;
@@ -235,7 +235,7 @@ h6 {
 
 /* News Ticker container */
 .tv-ticker {
-  background: #275D38;
+  background: #00692f;
   height: 70px;
 }
 
@@ -254,9 +254,9 @@ h6 {
 
 .tv-progress-dot-active {
   width: 40px;
-  background: #E35205;
-  background: -webkit-linear-gradient(left, #E35205 0%, #E35205 100%);
-  background: linear-gradient(to right, #E35205 0%, #E35205 100%);
+  background: #ff613e;
+  background: -webkit-linear-gradient(left, #ff613e 0%, #ff613e 100%);
+  background: linear-gradient(to right, #ff613e 0%, #ff613e 100%);
 }
 
 .tv-progress-dot-inactive {
@@ -300,4 +300,4 @@ video {
 
 .rounded-lg {
   border-radius: 0.5rem;
-}
+}
