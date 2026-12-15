@@ -19,7 +19,7 @@ export default function NewsTicker({ newsItems }) {
         <div style={{
             width: '100%',
             height: '70px',
-            background: '#275D38',
+            background: '#00692f',
             display: 'flex',
             WebkitDisplay: 'flex',
             alignItems: 'center',
@@ -28,11 +28,11 @@ export default function NewsTicker({ newsItems }) {
             flexShrink: 0,
             WebkitFlexShrink: 0,
             zIndex: 100,
-            borderTop: '2px solid #E35205'
+            borderTop: '2px solid #ff613e'
         }}>
             {/* Badge INFO GMAD */}
             <div style={{
-                background: '#E35205',
+                background: '#ff613e',
                 color: 'white',
                 height: '100%',
                 display: 'flex',

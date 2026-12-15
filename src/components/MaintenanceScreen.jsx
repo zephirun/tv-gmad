@@ -12,12 +12,12 @@ export default function MaintenanceScreen() {
             alignItems: 'center',
             justifyContent: 'center',
             fontFamily: 'var(--font-primary)',
-            color: '#275D38'
+            color: '#00692f'
         }}>
             <div style={{
                 marginBottom: '3rem',
                 animation: 'pulse 4s infinite ease-in-out',
-                color: '#E35205'
+                color: '#ff613e'
             }}>
                 <Wrench size={120} strokeWidth={1.5} />
             </div>
@@ -25,7 +25,7 @@ export default function MaintenanceScreen() {
             <h1 style={{
                 fontSize: '4rem',
                 fontWeight: '800',
-                color: '#275D38',
+                color: '#00692f',
                 textTransform: 'uppercase',
                 letterSpacing: '0.05em',
                 margin: 0
@@ -36,7 +36,7 @@ export default function MaintenanceScreen() {
             <div style={{
                 width: '120px',
                 height: '6px',
-                backgroundColor: '#E35205',
+                backgroundColor: '#ff613e',
                 marginTop: '1.5rem',
                 borderRadius: '3px'
             }} />

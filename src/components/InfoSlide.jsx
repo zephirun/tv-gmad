@@ -34,17 +34,17 @@ const Clock = () => {
                 fontSize: 'clamp(4rem, 9vw, 7rem)',
                 lineHeight: 1,
                 fontWeight: 200,
-                color: '#275D38',
+                color: '#00692f',
                 letterSpacing: '-0.03em',
                 fontFamily: 'var(--font-display)',
                 marginBottom: '12px'
             }}>
-                {dateTime.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}
+                {dateTime.toLocaleTimeString('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', second: '2-digit' })}
             </div>
             <div style={{
                 display: 'inline-flex',
                 alignItems: 'center',
-                backgroundColor: '#E35205',
+                backgroundColor: '#ff613e',
                 color: 'white',
                 padding: '0.6rem 1.5rem',
                 borderRadius: '9999px',
@@ -53,7 +53,7 @@ const Clock = () => {
                 textTransform: 'capitalize',
                 marginTop: '8px'
             }}>
-                {dateTime.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
+                {dateTime.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
             </div>
         </>
     );
@@ -108,7 +108,7 @@ export default function InfoSlide({ weather, settings }) {
             {/* Card Clima [0,1] */}
             <div style={{
                 ...cardBase,
-                backgroundColor: '#275D38',
+                backgroundColor: '#00692f',
                 display: 'flex',
                 flexDirection: 'column',
                 justifyContent: 'space-between',
@@ -147,7 +147,7 @@ export default function InfoSlide({ weather, settings }) {
                             {weather.temp}°
                         </span>
                         <p style={{
-                            color: '#E35205', fontWeight: 600,
+                            color: '#ff613e', fontWeight: 600,
                             fontSize: 'clamp(1.5rem, 2.5vw, 1.8rem)',
                             textTransform: 'capitalize', marginTop: '0.5rem'
                         }}>
@@ -196,7 +196,7 @@ export default function InfoSlide({ weather, settings }) {
                     <QRCodeSVG
                         value={currentInsta.url}
                         size={120}
-                        fgColor="#275D38"
+                        fgColor="#00692f"
                         bgColor="#ffffff"
                         level="M"
                     />
@@ -207,7 +207,7 @@ export default function InfoSlide({ weather, settings }) {
                     }}>
                         <div style={{
                             padding: '8px',
-                            background: 'linear-gradient(to bottom right, #8b5cf6 0%, #ec4899 50%, #E35205 100%)',
+                            background: 'linear-gradient(to bottom right, #8b5cf6 0%, #ec4899 50%, #ff613e 100%)',
                             borderRadius: '12px',
                             marginRight: '12px'
                         }}>
@@ -221,7 +221,7 @@ export default function InfoSlide({ weather, settings }) {
                     </div>
                     <p style={{
                         fontSize: 'clamp(1.8rem, 3vw, 2.5rem)',
-                        fontWeight: 800, color: '#275D38',
+                        fontWeight: 800, color: '#00692f',
                         marginBottom: '0.25rem', lineHeight: 1.2
                     }}>{currentInsta.user}</p>
                     <p style={{
@@ -236,7 +236,7 @@ export default function InfoSlide({ weather, settings }) {
             {/* Card Wi-Fi [1,1] */}
             <div style={{
                 ...cardBase,
-                backgroundColor: '#E35205',
+                backgroundColor: '#ff613e',
                 display: 'flex',
                 flexDirection: 'column',
                 justifyContent: 'center',

@@ -16,7 +16,7 @@ const Clock = () => {
         fontSize: '6.8rem',
         lineHeight: 1,
         fontWeight: 200,
-        color: '#275D38',
+        color: '#00692f',
         letterSpacing: '-0.025em',
         marginBottom: '0.5rem',
         fontFamily: "var(--font-display)"
@@ -28,7 +28,7 @@ const Clock = () => {
         alignItems: 'center',
         WebkitAlignItems: 'center',
         gap: '0.5rem',
-        backgroundColor: '#E35205',
+        backgroundColor: '#ff613e',
         color: 'white',
         paddingLeft: '1rem',
         paddingRight: '1rem',
@@ -42,10 +42,10 @@ const Clock = () => {
     return (
         <div style={{ textAlign: 'center', marginBottom: '1.25rem' }}>
             <div style={clockStyle}>
-                {dateTime.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}
+                {dateTime.toLocaleTimeString('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit' })}
             </div>
             <div style={dateBadgeStyle}>
-                {dateTime.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
+                {dateTime.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
             </div>
         </div>
     );
@@ -71,7 +71,7 @@ export default function Sidebar({ weather, setIsAdminOpen, settings }) {
         flexDirection: 'column',
         WebkitFlexDirection: 'column',
         background: '#ffffff',
-        color: '#275D38',
+        color: '#00692f',
         zIndex: 20,
         position: 'relative',
         height: '100%',
@@ -93,7 +93,7 @@ export default function Sidebar({ weather, setIsAdminOpen, settings }) {
     };
 
     const weatherCardStyle = {
-        background: '#275D38',
+        background: '#00692f',
         borderRadius: '24px',
         padding: '1.25rem',
         marginBottom: '1rem',
@@ -112,7 +112,7 @@ export default function Sidebar({ weather, setIsAdminOpen, settings }) {
     };
 
     const wifiCardStyle = {
-        background: '#E35205',
+        background: '#ff613e',
         borderRadius: '24px',
         padding: '1.25rem',
         position: 'relative',
@@ -139,7 +139,7 @@ export default function Sidebar({ weather, setIsAdminOpen, settings }) {
                     borderRadius: '8px',
                     zIndex: 50
                 }}
-                onMouseEnter={(e) => { e.target.style.opacity = 1; e.target.style.color = '#275D38'; e.target.style.backgroundColor = '#f0fdf4'; }}
+                onMouseEnter={(e) => { e.target.style.opacity = 1; e.target.style.color = '#00692f'; e.target.style.backgroundColor = '#f0fdf4'; }}
                 onMouseLeave={(e) => { e.target.style.opacity = 0; e.target.style.backgroundColor = 'transparent'; }}
             >
                 <Settings size={18} />
@@ -183,7 +183,7 @@ export default function Sidebar({ weather, setIsAdminOpen, settings }) {
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', position: 'relative', zIndex: 10 }}>
                         <div>
                             <span style={{ fontSize: '3.75rem', fontWeight: 700, color: 'white', letterSpacing: '-0.025em' }}>{weather.temp}°</span>
-                            <p style={{ color: '#E35205', fontWeight: 600, fontSize: '1.125rem', textTransform: 'capitalize', marginTop: '0.25rem' }}>{weather.condition}</p>
+                            <p style={{ color: '#ff613e', fontWeight: 600, fontSize: '1.125rem', textTransform: 'capitalize', marginTop: '0.25rem' }}>{weather.condition}</p>
                         </div>
                         <div style={{ color: 'rgba(255, 255, 255, 0.9)', transform: 'scale(2.5)', marginRight: '8px' }}>
                             {getWeatherDescription(weather.weatherCode || 0).icon}
@@ -196,7 +196,7 @@ export default function Sidebar({ weather, setIsAdminOpen, settings }) {
                     <div style={{ display: 'flex', alignItems: 'center', marginBottom: '0.75rem' }}>
                         <div style={{
                             padding: '6px',
-                            background: 'linear-gradient(to bottom right, #8b5cf6 0%, #ec4899 50%, #E35205 100%)',
+                            background: 'linear-gradient(to bottom right, #8b5cf6 0%, #ec4899 50%, #ff613e 100%)',
                             borderRadius: '8px',
                             marginRight: '8px'
                         }}>
@@ -223,13 +223,13 @@ export default function Sidebar({ weather, setIsAdminOpen, settings }) {
                             <QRCodeSVG
                                 value={currentInsta.url}
                                 size={60}
-                                fgColor="#275D38"
+                                fgColor="#00692f"
                                 bgColor="#ffffff"
                                 level="M"
                             />
                         </div>
                         <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', minWidth: 0 }}>
-                            <p style={{ fontSize: '0.90rem', fontWeight: 800, color: '#275D38', marginBottom: '2px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', transition: 'all 0.5s ease' }}>{currentInsta.user}</p>
+                            <p style={{ fontSize: '0.90rem', fontWeight: 800, color: '#00692f', marginBottom: '2px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', transition: 'all 0.5s ease' }}>{currentInsta.user}</p>
                             <p style={{ fontSize: '0.7rem', color: '#6b7280', fontWeight: 500 }}>Escaneie para seguir</p>
                         </div>
                     </div>
