@@ -42,10 +42,10 @@ const Clock = () => {
     return (
         <div style={{ textAlign: 'center', marginBottom: '1.25rem' }}>
             <div style={clockStyle}>
-                {dateTime.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}
+                {dateTime.toLocaleTimeString('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit' })}
             </div>
             <div style={dateBadgeStyle}>
-                {dateTime.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
+                {dateTime.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
             </div>
         </div>
     );
